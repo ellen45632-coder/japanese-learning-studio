@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f1e7">
+    <meta name="description" content="為繁體中文初學者設計的 30 天日語自學筆記。">
+    <title>日和 · Japanese Learning Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主要導覽">
+        <a class="brand" href="#home" data-page="home" aria-label="日和首頁">
+          <span class="brand-mark">日</span>
+          <span><strong>日和</strong><small>JAPANESE NOTEBOOK</small></span>
+        </a>
+        <p class="nav-caption">學習筆記</p>
+        <nav class="main-nav" id="side-nav"></nav>
+        <div class="sidebar-note">
+          <span class="note-flower">✿</span>
+          <p>每天一點點，<br>也能慢慢走很遠。</p>
+          <small>今日の一歩 · 每日的一步</small>
+        </div>
+        <div class="sidebar-footer"><span class="status-dot"></span> 你的學習，只屬於你</div>
+      </aside>
+      <main class="main-area">
+        <header class="topbar">
+          <div class="mobile-brand"><span class="brand-mark">日</span><strong>日和</strong></div>
+          <div class="topbar-spacer"></div>
+          <span class="today-label" id="today-label"></span>
+          <button class="avatar-button" data-page="settings" aria-label="前往設定">和</button>
+        </header>
+        <div class="page-content" id="page-content" tabindex="-1"></div>
+      </main>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="手機導覽"></nav>
+    </div>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
